@@ -17,15 +17,15 @@ jobs:
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
 
     steps:
-      - name: Backup .env
-        run: |
-          if [ -f .env ]; then mv .env /tmp/env_backup2; fi
+      # - name: Backup .env
+      #   run: |
+      #     if [ -f .env ]; then mv .env /tmp/env_backup2; fi
 
       - uses: actions/checkout@v4
 
-      - name: Restore .env
-        run: |
-          if [ /tmp/env_backup2 ]; then mv /tmp/env_backup2 .env; fi
+      # - name: Restore .env
+      #   run: |
+      #     if [ /tmp/env_backup2 ]; then mv /tmp/env_backup2 .env; fi
 
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
