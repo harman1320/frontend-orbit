@@ -1,0 +1,198 @@
+.create-repo-page {
+  background-color: #0d1117;
+  color: #f0f6fc;
+}
+
+/* MAIN CONTAINER */
+
+.create-repo-container {
+  max-width: 850px;
+  padding-top: 45px;
+  padding-bottom: 60px;
+}
+
+/* HEADER */
+
+.create-repo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.create-repo-header h4 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+.create-repo-header p {
+  color: #8b949e;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.create-repo-back {
+  color: #8b949e;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.create-repo-back:hover {
+  color: #58a6ff;
+}
+
+/* DIVIDER */
+
+.create-repo-container hr {
+  border-color: #30363d;
+  opacity: 1;
+  margin: 25px 0;
+}
+
+/* FORM SECTIONS */
+
+.create-repo-section {
+  margin: 25px 0;
+}
+
+.create-repo-label {
+  display: block;
+  color: #f0f6fc;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.optional-label {
+  color: #8b949e;
+  font-weight: 400;
+  margin-left: 5px;
+}
+
+/* OWNER */
+
+.create-repo-owner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #f0f6fc;
+}
+
+.owner-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #21262d;
+  border: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.owner-separator {
+  color: #8b949e;
+}
+
+/* INPUTS */
+
+.create-repo-input {
+  background-color: #0d1117;
+  color: #f0f6fc;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+
+.create-repo-input::placeholder {
+  color: #6e7681;
+}
+
+.create-repo-input:focus {
+  background-color: #0d1117;
+  color: #f0f6fc;
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 3px rgba(56, 139, 253, 0.15);
+}
+
+.create-repo-section small {
+  display: block;
+  color: #8b949e;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* VISIBILITY OPTIONS */
+
+.visibility-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.visibility-option:hover {
+  border-color: #8b949e;
+}
+
+.visibility-option input {
+  margin-top: 5px;
+  accent-color: #238636;
+  cursor: pointer;
+}
+
+.visibility-option strong {
+  font-size: 14px;
+  color: #f0f6fc;
+}
+
+.visibility-option p {
+  font-size: 12px;
+  color: #8b949e;
+  margin: 5px 0 0;
+}
+
+/* SUBMIT BUTTON */
+
+.create-repo-submit {
+  background-color: #238636;
+  color: white;
+  border: 1px solid rgba(240, 246, 252, 0.1);
+  border-radius: 6px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.create-repo-submit:hover {
+  background-color: #2ea043;
+}
+
+.create-repo-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 576px) {
+  .create-repo-container {
+    padding: 30px 20px;
+  }
+
+  .create-repo-header {
+    flex-direction: column;
+  }
+
+  .create-repo-header h4 {
+    font-size: 19px;
+  }
+}
